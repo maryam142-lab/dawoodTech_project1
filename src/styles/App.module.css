@@ -1,0 +1,36 @@
+.heroWrapper {
+  position: relative;
+  min-height: 100vh;
+}
+
+.section,
+.sectionAlt {
+  min-height: 70vh;
+  padding: 5rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.section {
+  background: var(--surface);
+}
+
+.sectionAlt {
+  background: var(--surface-alt);
+}
+
+.section h2,
+.sectionAlt h2 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.section p,
+.sectionAlt p {
+  margin: 0;
+  max-width: 640px;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+}

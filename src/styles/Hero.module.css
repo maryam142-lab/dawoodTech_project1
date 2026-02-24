@@ -1,0 +1,60 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  background-image: url('/hero_1.jpg');
+  background-size: cover;
+  background-position: center;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 1.25rem;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, var(--overlay-start), var(--overlay-end));
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  color: var(--text-light);
+}
+
+.content h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 8vw, 5rem);
+  line-height: 1.05;
+}
+
+.content p {
+  margin: 1rem 0 1.7rem;
+  font-size: clamp(1rem, 2.7vw, 1.35rem);
+}
+
+.content p a {
+  color: #ffffff;
+  text-decoration-thickness: 2px;
+}
+
+.content p a:hover {
+  color: var(--accent);
+}
+
+.ctaButton {
+  display: inline-block;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0px;
+  font-weight: 700;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.ctaButton:hover {
+  background: #ffffff;
+  color: #101010;
+}

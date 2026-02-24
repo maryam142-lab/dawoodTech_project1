@@ -1,0 +1,32 @@
+﻿:root {
+  --text-light: #ffffff;
+  --surface: #f2efe8;
+  --surface-alt: #e8f0ee;
+  --accent: #d9a441;
+  --overlay-start: rgba(0, 0, 0, 0.52);
+  --overlay-end: rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #1f1f1f;
+}
+
+a {
+  color: inherit;
+}

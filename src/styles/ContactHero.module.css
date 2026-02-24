@@ -1,0 +1,57 @@
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 80vh;
+  background-image: url('https://preview.colorlib.com/theme/hepta/images/slider-2.jpg');
+  background-size: cover;
+  background-position: center;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 5rem 1.25rem;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  color: #ffffff;
+  font-family: Georgia, 'Times New Roman', serif;
+  animation: textUp 0.8s ease-out both;
+}
+
+.content h1 {
+  margin: 0;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.content p {
+  margin: 1rem 0 0;
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+@media (max-width: 768px) {
+  .content h1 {
+    font-size: 40px;
+  }
+}
+
+@keyframes textUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,74 @@
+.footer {
+  width: 100%;
+  background: #111111;
+  color: #ffffff;
+  padding: 4rem 1.25rem;
+}
+
+.grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.grid h3 {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+}
+
+.grid p {
+  margin: 0 0 0.7rem;
+  color: #d6d6d6;
+}
+
+.grid ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.grid a {
+  color: #d6d6d6;
+  text-decoration: none;
+}
+
+.form {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+}
+
+.form input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #3b3b3b;
+  background: #1a1a1a;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 0.7rem 0.8rem;
+}
+
+.form button {
+  border: none;
+  background: #d9534f;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 0.7rem 0.9rem;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

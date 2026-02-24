@@ -1,0 +1,152 @@
+.galleryHeaderSection {
+  width: 100%;
+  background: #ffffff;
+  padding: 100px 1.25rem;
+}
+
+.headerWrap {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.headerWrap h2 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+.headerWrap p {
+  margin: 0;
+  color: #575757;
+  line-height: 1.8;
+}
+
+.upEnter {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sliderSplit {
+  width: 100%;
+  padding: 0 1.25rem 100px;
+  background: linear-gradient(to bottom, #ffffff 0%, #ffffff 50%, #f8f9fa 50%, #f8f9fa 100%);
+}
+
+.sliderRow {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr) 56px;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.sliderFrame {
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  height: 500px;
+}
+
+.swiper,
+.swiper :global(.swiper-wrapper),
+.swiper :global(.swiper-slide) {
+  height: 100%;
+}
+
+.slide {
+  height: 100%;
+}
+
+.slideImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.navButton {
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  border: none;
+  background: #ffffff;
+  color: #202020;
+  cursor: pointer;
+  font-size: 1.5rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.moreFeaturesSection {
+  width: 100%;
+  background: #f8f9fa;
+  padding: 100px 0;
+}
+
+.moreFeaturesSection .headerWrap {
+  padding: 0 1.25rem;
+}
+
+.cardsGrid {
+  max-width: 1100px;
+  margin: 60px auto 0;
+  padding: 0 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 28px;
+}
+
+.cardImage {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 1rem 0 0;
+  font-size: 1.15rem;
+  line-height: 1.4;
+  text-align: left;
+}
+
+@media (max-width: 980px) {
+  .cardsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sliderFrame {
+    height: 420px;
+  }
+}
+
+@media (max-width: 680px) {
+  .sliderRow {
+    grid-template-columns: 1fr;
+  }
+
+  .navButton {
+    display: none;
+  }
+
+  .sliderFrame {
+    height: 340px;
+  }
+
+  .cardsGrid {
+    grid-template-columns: 1fr;
+  }
+}

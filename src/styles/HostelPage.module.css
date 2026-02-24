@@ -1,0 +1,8 @@
+.heroWrapper {
+  position: relative;
+  min-height: 100vh;
+}
+
+.anchorSection {
+  min-height: 1px;
+}

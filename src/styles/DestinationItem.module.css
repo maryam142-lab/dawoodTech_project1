@@ -1,0 +1,60 @@
+﻿.item {
+  width: 100%;
+  max-width: 250px;
+  text-align: center;
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+}
+
+.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+}
+
+.item h3 {
+  margin: 1rem 0 0.6rem;
+  color: #1e1e1e;
+  font-size: 1.15rem;
+}
+
+.ratingRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.stars {
+  position: relative;
+  display: inline-block;
+  line-height: 1;
+  font-size: 1rem;
+}
+
+.starsBase {
+  color: #c4c4c4;
+}
+
+.starsFill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  overflow: hidden;
+  color: #17a2b8;
+  white-space: nowrap;
+}
+
+.reviewText {
+  color: #6d6d6d;
+  font-size: 0.9rem;
+}

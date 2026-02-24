@@ -1,0 +1,35 @@
+﻿.card {
+  text-align: center;
+  padding: 0.5rem;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  transform: translateY(50px);
+  opacity: 0;
+  transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+}
+
+.visible {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.icon {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+
+.card h3 {
+  margin: 0 0 0.7rem;
+  font-size: 1.3rem;
+  color: #1f1f1f;
+  font-weight: 700;
+}
+
+.card p {
+  margin: 0;
+  color: #616161;
+  line-height: 1.7;
+}

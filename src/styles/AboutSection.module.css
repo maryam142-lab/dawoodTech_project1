@@ -1,0 +1,134 @@
+﻿.aboutSection {
+  width: 100%;
+  padding: 5rem 1.25rem;
+  background: #ffffff;
+}
+
+.inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  grid-template-columns: 1fr;
+}
+
+.imageWrap,
+.content {
+  transform: translateY(100px);
+  opacity: 0;
+  transition: transform 0.9s ease-out, opacity 0.9s ease-out;
+}
+
+.visible {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  max-height: 520px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.content h2 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.75rem, 3vw, 2.6rem);
+  color: #1b1b1b;
+}
+
+.content p {
+  margin: 0 0 1rem;
+  color: #4f4f4f;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+.videoButton {
+  margin-top: 0.5rem;
+  border: none;
+  background: transparent;
+  color: #87ceeb;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 0;
+}
+
+.playIcon {
+  width: 2.1rem;
+  height: 2.1rem;
+  border: 1px solid #87ceeb;
+  color: #87ceeb;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  padding-left: 0.1rem;
+}
+
+.videoButton:hover {
+  color: #87ceeb;
+}
+
+.videoButton:hover .playIcon {
+  border-color: #87ceeb;
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: grid;
+  place-items: center;
+  z-index: 60;
+  padding: 1rem;
+}
+
+.modalContent {
+  position: relative;
+  width: min(94vw, 980px);
+}
+
+.closeButton {
+  position: absolute;
+  top: -2.3rem;
+  right: 0;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.videoWrap {
+  width: 100%;
+  background: #87ceeb;
+  border-radius: 8px;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+}
+
+.videoWrap iframe {
+  width: 100%;
+  height: 100%;
+  border: 2px solid #87ceeb;
+}
+
+@media (min-width: 880px) {
+  .inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+
+  .content {
+    transition-delay: 0.08s;
+  }
+}
